@@ -1,0 +1,18 @@
+{
+  "name": "Sankhya — Abacus & Vedic Mathematics Academy",
+  "short_name": "Sankhya",
+  "description": "Weekend Abacus (ages 5–10) and Vedic Mathematics (12+ & competitive exams) academy building deep focus and rapid mental calculation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#1F4E46",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
